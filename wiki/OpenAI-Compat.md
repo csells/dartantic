@@ -79,4 +79,4 @@ These providers use their own native APIs in dartantic and are not OpenAI-compat
 - For Google AI OpenAI-compatible endpoint, use your Google AI Studio API key (GEMINI_API_KEY) and the special base URL as shown above. See the [official Gemini OpenAI compatibility docs](https://ai.google.dev/gemini-api/docs/openai) for details.
 - **Cohere**: Multi-tool calling disabled due to a bug in their OpenAI-compatible API. Cohere generates non-unique tool call IDs (e.g., `tool_name0`) that collide across conversation turns, violating their own uniqueness requirement and causing 400 errors in multi-turn scenarios. Single tool calls work fine.
 - **Together AI**: Tool support disabled due to non-standard streaming format that uses `<|python_tag|>` prefix instead of standard OpenAI tool_calls format.
-- For a more comprehensive and up-to-date list of OpenAI-compatible providers, see [cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources).
+- For a more comprehensive and up-to-date list of OpenAI-compatible providers, see [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis).
